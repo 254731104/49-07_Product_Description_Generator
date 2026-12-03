@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://product-description-generator-tool.com/sitemap.xml
+Sitemap: https://product-description-generator-d93.pages.dev/sitemap.xml
